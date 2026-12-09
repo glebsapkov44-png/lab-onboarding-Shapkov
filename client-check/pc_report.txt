@@ -1,0 +1,147 @@
+Диагностика и аудит клиентского компьютера
+Дата и время формирования: 09.12.2026 13:44:18
+========================================
+
+Операционная система
+----------------------------------------
+Название: Microsoft Windows 11 Home
+Версия: 10.0.26300
+
+Процессор
+----------------------------------------
+Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz
+
+Оперативная память
+----------------------------------------
+Всего памяти: 15 ГБ
+Свободно памяти: 8 ГБ
+
+Диск C
+----------------------------------------
+Всего места: 111 ГБ
+Свободно места: 26 ГБ
+
+Установленные программы
+----------------------------------------
+﻿7-Zip 19.00
+ACA & MEP 2020 Object Enabler
+ACAD Private
+AutoCAD 2020
+AutoCAD 2020 — Русский (Russian)
+AutoCAD 2020 Language Pack — Русский (Russian)
+Autodesk App Manager 2020
+Bonjour
+Core Temp 1.21
+Fishing Inc
+Geometry Dash
+Google Chrome
+Google Update Helper
+Java 8 Update 401 (64-bit)
+Java Auto Updater
+K-Lite Mega Codec Pack 14.0.0
+MAX
+McAfee Safe Connect
+McAfee Security Scan Plus
+Microsoft Edge
+Microsoft GameInput
+Microsoft Office LTSC профессиональный плюс 2024 - ru-ru
+Microsoft OneDrive
+Microsoft SQL Server 2014 Express LocalDB
+Microsoft Teams Meeting Add-in for Microsoft Office
+Microsoft Update Health Tools
+Microsoft Visual Basic for Applications 7.1 (x64)
+Microsoft Visual Basic for Applications 7.1 (x64) English
+Microsoft Visual C++ 2005 Redistributable
+Microsoft Visual C++ 2005 Redistributable (x64)
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.17
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4148
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.17
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.4148
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161
+Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219
+Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219
+Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030
+Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030
+Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.61030
+Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.61030
+Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.61030
+Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.61030
+Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.21005
+Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501
+Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501
+Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.21005
+Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.21005
+Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.21005
+Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.21005
+Microsoft Visual C++ 2022 X64 Additional Runtime - 14.51.36247
+Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.51.36247
+Microsoft Visual C++ 2022 X86 Additional Runtime - 14.51.36247
+Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.51.36247
+Microsoft Visual C++ v14 Redistributable (x64) - 14.51.36247
+Microsoft Visual C++ v14 Redistributable (x86) - 14.51.36247
+Microsoft Windows Application Compatibility Fix Database
+Microsoft XNA Framework Redistributable 4.0
+Microsoft XNA Framework Redistributable 4.0 Refresh
+Might and Magic Heroes VII
+Might and Magic Heroes VII v.1.8
+MudRunner
+NVIDIA Install Application
+NVIDIA Графический драйвер 610.88
+Office 16 Click-to-Run Extensibility Component
+Office 16 Click-to-Run Licensing Component
+Office 16 Click-to-Run Localization Component
+PostgreSQL 17
+Radmin VPN 2.0.9
+RICOH SP 100SU/100SF TWAIN/WIA
+Sid Meier's Civilization V
+Sid Meiers Civilization V The Complete Edition v.1.0.3.279
+Steam
+Terraria
+TLauncher
+Ubisoft Connect
+Update for x64-based Windows Systems (KB5001716)
+Valheim
+Viber
+War Thunder Launcher 1.0.3.526
+Winamp
+Windows 10 Codec Pack 2.2.3
+WinRAR 7.20 (64-разрядная)
+Xbox Service
+Голосовой помощник Алиса
+Менеджер браузеров
+Рекомендованные приложения Autodesk 2020
+Среда выполнения Microsoft Edge WebView2 Runtime
+Фотографии
+
+Рекомендации по базовому офисному ПО
+----------------------------------------
+[OK] Офисный пакет: требование выполнено (Microsoft Office LTSC профессиональный плюс 2024 - ru-ru)
+[OK] Архиватор: требование выполнено (﻿7-Zip 19.00)
+[ Не обнаружена программа для чтения PDF. Рекомендуется установить SumatraPDF или Foxit PDF Reader.
+[OK] Браузер: требование выполнено (Google Chrome)
+[ В реестре не найден сторонний антивирус. Проверьте, что встроенный Защитник Windows активен и обновляется.
+
+ПО, не относящееся к базовым офисным задачам (к проверке)
+----------------------------------------
+Примечание: вывод ниже является рекомендацией к проверке, а не указанием к удалению.
+
+Игровое ПО и платформы:
+  - Microsoft GameInput (не относится к базовым офисным задачам и подлежит проверке)
+  - Steam (не относится к базовым офисным задачам и подлежит проверке)
+  - Ubisoft Connect (не относится к базовым офисным задачам и подлежит проверке)
+
+Торрент-клиенты и P2P:
+  - не найдено
+
+Мессенджеры для личного общения:
+  - Viber (не относится к базовым офисным задачам и подлежит проверке)
+
+Развлечения и оформление:
+  - Winamp (не относится к базовым офисным задачам и подлежит проверке)
+
+Итог проверки
+----------------------------------------
+Проверено категорий базового ПО: 5
+Выдано рекомендаций: 7
+Отчёт сохранён: G:\Program Files\OneDrive\Desktop\client-check\pc_report.txt
